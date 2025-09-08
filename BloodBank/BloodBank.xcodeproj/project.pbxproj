@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		D27211052E6D9BEC00849D19 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D27211042E6D9BE900849D19 /* ProfileView.swift */; };
+		D27211072E6D9BFA00849D19 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D27211062E6D9BF900849D19 /* ProfileViewModel.swift */; };
+		D27211092E6DCFB700849D19 /* ProfileToolbarModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = D27211082E6DCFB500849D19 /* ProfileToolbarModifier.swift */; };
 		F3046E922E51DCA400C9099D /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3046E912E51DCA400C9099D /* RegisterView.swift */; };
 		F3046E952E5229DF00C9099D /* Router.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3046E942E5229DF00C9099D /* Router.swift */; };
 		F3046E982E522CAE00C9099D /* AdminDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3046E972E522CAE00C9099D /* AdminDashboardView.swift */; };
@@ -55,6 +58,9 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		D27211042E6D9BE900849D19 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		D27211062E6D9BF900849D19 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		D27211082E6DCFB500849D19 /* ProfileToolbarModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileToolbarModifier.swift; sourceTree = "<group>"; };
 		F3046E912E51DCA400C9099D /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
 		F3046E942E5229DF00C9099D /* Router.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Router.swift; sourceTree = "<group>"; };
 		F3046E972E522CAE00C9099D /* AdminDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminDashboardView.swift; sourceTree = "<group>"; };
@@ -113,6 +119,32 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		D27211012E6D9BB800849D19 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				D27211032E6D9BD600849D19 /* ViewModels */,
+				D27211022E6D9BCC00849D19 /* Views */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		D27211022E6D9BCC00849D19 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D27211082E6DCFB500849D19 /* ProfileToolbarModifier.swift */,
+				D27211042E6D9BE900849D19 /* ProfileView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D27211032E6D9BD600849D19 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				D27211062E6D9BF900849D19 /* ProfileViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
 		F3046E932E5229C600C9099D /* Navigation */ = {
 			isa = PBXGroup;
 			children = (
@@ -203,7 +235,6 @@
 			isa = PBXGroup;
 			children = (
 				F30942CA2E50F5A90001042E /* APIClient.swift */,
-				F30942CC2E51013F0001042E /* AuthService.swift */,
 			);
 			path = Network;
 			sourceTree = "<group>";
@@ -241,6 +272,7 @@
 		F3DD975B2E54E34400441BC0 /* Features */ = {
 			isa = PBXGroup;
 			children = (
+				D27211012E6D9BB800849D19 /* Profile */,
 				F3DD97632E54E43800441BC0 /* Auth */,
 				F3DD975C2E54E37200441BC0 /* Organisation */,
 			);
@@ -293,6 +325,7 @@
 		F3DD97632E54E43800441BC0 /* Auth */ = {
 			isa = PBXGroup;
 			children = (
+				F30942CC2E51013F0001042E /* AuthService.swift */,
 				F3DD97662E54E46800441BC0 /* ViewModels */,
 				F3DD97652E54E45E00441BC0 /* Views */,
 				F3DD97642E54E44B00441BC0 /* Models */,
@@ -466,12 +499,15 @@
 				F3F893672E5393090001E37B /* OrganisationTabs.swift in Sources */,
 				F3046E9C2E522CDC00C9099D /* OrganisationDashboardView.swift in Sources */,
 				F3D0550A2E4CF70C00FCECF3 /* AppState.swift in Sources */,
+				D27211092E6DCFB700849D19 /* ProfileToolbarModifier.swift in Sources */,
 				F3DD97682E54E52400441BC0 /* AddInventorySheet.swift in Sources */,
 				F35297B72E4BA68100EFFC51 /* LaunchView.swift in Sources */,
 				F3DD97562E54DF9100441BC0 /* InventoryView.swift in Sources */,
 				F30942D22E5117FF0001042E /* LoginView.swift in Sources */,
+				D27211072E6D9BFA00849D19 /* ProfileViewModel.swift in Sources */,
 				F3DD97582E54DFE300441BC0 /* InventoryViewModel.swift in Sources */,
 				F3046E9A2E522CBF00C9099D /* HospitalDashboardView.swift in Sources */,
+				D27211052E6D9BEC00849D19 /* ProfileView.swift in Sources */,
 				F30942C92E50F3CC0001042E /* AuthResponse.swift in Sources */,
 				F3DD975A2E54DFF700441BC0 /* Inventory.swift in Sources */,
 				F30942CF2E510EC60001042E /* AuthViewModel.swift in Sources */,
@@ -644,6 +680,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -672,6 +709,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

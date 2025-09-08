@@ -89,4 +89,9 @@ class AuthViewModel: ObservableObject {
                 }
             }
     }
+    
+    func logOut(router: Router) {
+        AppState.shared.logOut()
+        router.reset(to: .login)
+    }
 }

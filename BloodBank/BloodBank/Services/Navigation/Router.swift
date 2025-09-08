@@ -16,6 +16,7 @@ enum AppRoute: Hashable {
     case hospitalDashboard
     case organisationDashboard
     case adminDashboard
+    case profile
 }
 
 class Router: ObservableObject {

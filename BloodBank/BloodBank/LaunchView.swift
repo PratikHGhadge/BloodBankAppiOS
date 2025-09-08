@@ -32,6 +32,7 @@ struct LaunchView: View {
                 .padding(.bottom, 40)
         }
         .onAppear() {
+            print("Appeared!")
             checkAuth()
         }
     }

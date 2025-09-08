@@ -79,6 +79,8 @@ class AuthService {
                 method: "GET",
                 token: savedToken,
                 completion: completion)
+        } else {
+            completion(.failure(.noData))
         }
     }
 }

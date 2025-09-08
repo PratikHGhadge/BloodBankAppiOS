@@ -10,6 +10,7 @@ import SwiftUI
 @main
 struct BloodBankApp: App {
     @StateObject private var router = Router()
+    @StateObject private var authVm = AuthViewModel()
     
     var body: some Scene {
         WindowGroup {
@@ -31,6 +32,8 @@ struct BloodBankApp: App {
                             HospitalDashboardView()
                         case .organisationDashboard:
                             OrganisationDashboardView()
+                        case .profile:
+                            ProfileView(authViewModel: authVm)
                         }
                     }
             }

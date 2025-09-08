@@ -10,15 +10,19 @@ import SwiftUI
 
 struct AdminDashboardView: View {
     @State private var selectedTab: AdminTabs = .donorList
-
+    @EnvironmentObject var router: Router
+    
     var body: some View {
-        TabView(selection: $selectedTab) {
-            ForEach(AdminTabs.allCases) { menu in
-                menu.destination.tabItem {
-                    Label(menu.title, systemImage: menu.icon)
+        VStack{
+            TabView(selection: $selectedTab) {
+                ForEach(AdminTabs.allCases) { menu in
+                    menu.destination.tabItem {
+                        Label(menu.title, systemImage: menu.icon)
+                    }
                 }
             }
         }
+        .withProfileButton()
     }
 }
 

@@ -10,15 +10,18 @@ import SwiftUI
 
 struct OrganisationDashboardView: View {
     @State private var selectedTab: OrganisationTabs = .inventory
-
+    
     var body: some View {
-        TabView(selection: $selectedTab) {
-            ForEach(OrganisationTabs.allCases) { menu in
-                menu.destination.tabItem {
-                    Label(menu.title, systemImage: menu.icon)
+        VStack {
+            TabView(selection: $selectedTab) {
+                ForEach(OrganisationTabs.allCases) { menu in
+                    menu.destination.tabItem {
+                        Label(menu.title, systemImage: menu.icon)
+                    }
                 }
             }
         }
+        .withProfileButton()
     }
 }
 
