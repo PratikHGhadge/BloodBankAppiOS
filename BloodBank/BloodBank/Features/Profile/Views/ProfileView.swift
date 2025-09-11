@@ -22,7 +22,7 @@ struct ProfileView: View {
             ZStack {
                 Circle()
                     .fill(Color.red.opacity(0.2))
-                    .frame(width: 120, height: 120)
+                    .frame(width: 125, height: 125)
                 
                 Image(systemName: "person.crop.circle.fill")
                     .resizable()
